@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Vastmart Pharmacy's complete catalog of medicines, supplements, and healthcare products. Filter by category and find exactly what you need.">
+    <title>Products - Vastmart Pharmacy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="products.css">
+</head>
+<body class="bg-gray-100 font-poppins">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="logo flex items-center">
+                <img src="/images/logo.jpg" alt="Vastmart Pharmacy Logo" class="h-10 sm:h-12">
+                <div class="ml-3">
+                    <h1 class="text-xl sm:text-2xl font-bold text-green-600">Vastmart Pharmacy</h1>
+                    <span class="text-xs sm:text-sm text-gray-500">A New Nature Perspective</span>
+                </div>
+            </div>
+            <nav class="nav hidden md:flex space-x-4 lg:space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-green-600 text-sm lg:text-base">Home</a>
+                <a href="about.html" class="text-gray-600 hover:text-green-600 text-sm lg:text-base">About</a>
+                <a href="products.html" class="text-green-600 font-semibold active text-sm lg:text-base">Products</a>
+                <a href="featured.html" class="text-gray-600 hover:text-green-600 text-sm lg:text-base">Featured</a>
+                <a href="services.html" class="text-gray-600 hover:text-green-600 text-sm lg:text-base">Services</a>
+                <a href="blog.html" class="text-gray-600 hover:text-green-600 text-sm lg:text-base">Blog</a>
+                <a href="contact.html" class="text-gray-600 hover:text-green-600 text-sm lg:text-base">Contact</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button id="cart-toggle" class="relative text-gray-600 hover:text-green-600" aria-label="View Cart">
+                    <i class="fas fa-shopping-cart text-lg sm:text-xl"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">0</span>
+                </button>
+                <button class="mobile-menu-btn md:hidden flex flex-col space-y-1 cursor-pointer" aria-label="Toggle Menu">
+                    <span class="w-6 h-0.5 bg-gray-600"></span>
+                    <span class="w-6 h-0.5 bg-gray-600"></span>
+                    <span class="w-6 h-0.5 bg-gray-600"></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav hidden md:hidden bg-white shadow-md">
+            <ul class="flex flex-col items-center py-4 space-y-2">
+                <li><a href="index.html" class="text-gray-600 hover:text-green-600 text-base">Home</a></li>
+                <li><a href="about.html" class="text-gray-600 hover:text-green-600 text-base">About</a></li>
+                <li><a href="products.html" class="text-green-600 font-semibold text-base">Products</a></li>
+                <li><a href="featured.html" class="text-gray-600 hover:text-green-600 text-base">Featured</a></li>
+                <li><a href="services.html" class="text-gray-600 hover:text-green-600 text-base">Services</a></li>
+                <li><a href="blog.html" class="text-gray-600 hover:text-green-600 text-base">Blog</a></li>
+                <li><a href="contact.html" class="text-gray-600 hover:text-green-600 text-base">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header bg-green-600 text-white py-8 sm:py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold mb-2">Our Products</h1>
+            <p class="text-base sm:text-lg lg:text-xl">Comprehensive Range of Healthcare Solutions</p>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="search-filter py-6 sm:py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4 sm:mb-6">
+                <div class="search-box w-full md:w-1/2 relative mb-4 md:mb-0">
+                    <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                    <input type="text" id="products-search" class="w-full pl-10 pr-10 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600 text-sm sm:text-base" placeholder="Search for medicines, supplements, or healthcare products..." aria-label="Search products">
+                    <button id="clear-search" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-green-600 hidden" aria-label="Clear search">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="sort-options flex items-center">
+                    <label for="sort-select" class="mr-2 text-gray-600 text-sm sm:text-base hidden sm:block">Sort by:</label>
+                    <select id="sort-select" class="border rounded-lg py-2 px-3 focus:outline-none focus:ring-2 focus:ring-green-600 text-sm sm:text-base" aria-label="Sort products">
+                        <option value="name">Name (A-Z)</option>
+                        <option value="name-desc">Name (Z-A)</option>
+                        <option value="price">Price (Low to High)</option>
+                        <option value="price-desc">Price (High to Low)</option>
+                        <option value="rating">Rating (High to Low)</option>
+                        <option value="rating-desc">Rating (Low to High)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="category-filters flex flex-wrap gap-2 mb-4 sm:mb-6">
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-green-600 text-white rounded-lg text-xs sm:text-sm" data-category="all">All Products</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="pain-relief">Pain Relief</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="antibiotics">Antibiotics</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="antivirals">Antivirals</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="antifungals">Antifungals</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="antimalarials">Antimalarials</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="allergy">Cold & Allergy</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="cardio">Cardiovascular</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="gastro">Gastrointestinal</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="diabetes">Diabetes</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="hormones">Hormones</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="mental">Mental Health</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="skin">Dermatological</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="vitamins">Vitamins</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="cough-syrup">Cough Syrup</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="hygiene">Hygiene</button>
+                <button class="category-card filter-btn px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-green-600 hover:text-white text-xs sm:text-sm" data-category="equipment">Medical Equipment</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-grid-section py-6 sm:py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="products-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Products will be loaded dynamically via JavaScript -->
+            </div>
+            <div class="pagination flex justify-center items-center mt-6 space-x-2">
+                <button class="page-btn prev px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 rounded-lg disabled:opacity-50 text-sm sm:text-base" disabled aria-label="Previous page">Previous</button>
+                <div class="page-numbers flex space-x-1"></div>
+                <button class="page-btn next px-3 py-1 sm:px-4 sm:py-2 bg-gray-200 rounded-lg text-sm sm:text-base" aria-label="Next page">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Order Section -->
+    <section class="quick-order bg-white py-8 sm:py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="order-info w-full lg:w-1/2">
+                    <h2 class="text-xl sm:text-2xl font-bold mb-2">Need Help Finding Products?</h2>
+                    <p class="text-gray-600 mb-4 text-sm sm:text-base">Our pharmacists are available to help you find the right medications and answer any questions you may have.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center text-sm sm:text-base"><i class="fas fa-clock text-green-600 mr-2"></i> Quick Prescription Service</div>
+                        <div class="flex items-center text-sm sm:text-base"><i class="fas fa-truck text-green-600 mr-2"></i> Same Day Delivery Available</div>
+                        <div class="flex items-center text-sm sm:text-base"><i class="fas fa-user-md text-green-600 mr-2"></i> Expert Consultation</div>
+                    </div>
+                </div>
+                <div class="order-actions flex flex-wrap gap-3 sm:gap-4">
+                    <a href="tel:+254700123456" class="btn bg-green-600 text-white px-4 sm:px-6 py-2 rounded-lg hover:bg-green-700 text-sm sm:text-base"><i class="fas fa-phone mr-2"></i> Call to Order</a>
+                    <a href="https://wa.me/254700123456" class="btn bg-green-500 text-white px-4 sm:px-6 py-2 rounded-lg hover:bg-green-600 text-sm sm:text-base" target="_blank"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Order</a>
+                    <a href="contact.html" class="btn border border-green-600 text-green-600 px-4 sm:px-6 py-2 rounded-lg hover:bg-green-600 hover:text-white text-sm sm:text-base"><i class="fas fa-store mr-2"></i> Visit Pharmacy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Information -->
+    <section class="safety-info bg-gray-200 py-6 sm:py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center">
+                <i class="fas fa-exclamation-triangle text-yellow-500 text-xl sm:text-2xl mr-0 sm:mr-4 mb-4 sm:mb-0"></i>
+                <div>
+                    <h3 class="text-lg sm:text-xl font-bold">Important Safety Information</h3>
+                    <p class="text-gray-600 text-sm sm:text-base">All medications should be taken as directed by your healthcare provider. Read the product information carefully and consult our pharmacists if you have any questions about dosage, side effects, or drug interactions. Keep medications out of reach of children and store according to package instructions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 sm:py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-4">Vastmart Pharmacy</h3>
+                    <p class="text-gray-400 text-sm sm:text-base">A New Nature Perspective</p>
+                    <p class="text-gray-400 text-sm sm:text-base">Your trusted partner in health and wellness, providing quality pharmaceutical care with a natural approach.</p>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm sm:text-base">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="products.html" class="text-gray-400 hover:text-white">Products</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-white">Blog</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-lg font-semibold mb-4">Contact Info</h4>
+                    <p class="text-gray-400 text-sm sm:text-base"><i class="fas fa-map-marker-alt mr-2"></i> Fastmart Supermarket-Njiru, Nairobi, Kenya</p>
+                    <p class="text-gray-400 text-sm sm:text-base"><i class="fas fa-phone mr-2"></i> +254 700 123 456</p>
+                    <p class="text-gray-400 text-sm sm:text-base"><i class="fas fa-envelope mr-2"></i> info@vastmartpharmacy.co.ke</p>
+                    <p class="text-gray-400 text-sm sm:text-base"><i class="fas fa-clock mr-2"></i> Mon-Sat: 8AM-8PM, Sun: 10AM-4PM</p>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/me/" target="_blank" class="text-gray-400 hover:text-white text-lg"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/vastmartpharmacy" target="_blank" class="text-gray-400 hover:text-white text-lg"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@vastmartpharmacy" target="_blank" class="text-gray-400 hover:text-white text-lg"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@VastmartPharmacy" target="_blank" class="text-gray-400 hover:text-white text-lg"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-6 sm:mt-8 text-center">
+                <p class="text-gray-400 text-sm sm:text-base">&copy; 2025 Vastmart Pharmacy Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-4 right-4 flex flex-col space-y-3 sm:space-y-4 z-40">
+        <a href="https://wa.me/254700123456" class="bg-green-500 text-white p-3 sm:p-4 rounded-full shadow-lg hover:bg-green-600" target="_blank" aria-label="Contact via WhatsApp">
+            <i class="fab fa-whatsapp text-lg sm:text-xl"></i>
+        </a>
+        <a href="tel:+254700123456" class="bg-green-600 text-white p-3 sm:p-4 rounded-full shadow-lg hover:bg-green-700" aria-label="Call to order">
+            <i class="fas fa-phone text-lg sm:text-xl"></i>
+        </a>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="modal fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+        <div class="modal-content bg-white rounded-lg p-4 sm:p-6 max-w-md sm:max-w-lg w-11/12 sm:w-full relative">
+            <button class="close-modal absolute top-2 right-2 text-gray-600 hover:text-red-600 cursor-pointer text-xl sm:text-2xl" aria-label="Close product details">&times;</button>
+            <div class="modal-body">
+                <img id="modal-product-img" src="" alt="" class="w-full h-40 sm:h-48 object-contain rounded-lg mb-4">
+                <h2 id="modal-product-title" class="text-lg sm:text-2xl font-bold mb-2"></h2>
+                <p id="modal-product-price" class="text-base sm:text-lg text-green-600 mb-2"></p>
+                <p id="modal-product-desc" class="text-gray-600 text-sm sm:text-base mb-2"></p>
+                <p id="modal-product-category" class="text-xs sm:text-sm text-gray-500 mb-4"></p>
+                <div id="modal-product-rating" class="flex mb-4"></div>
+                <div class="quantity-control flex items-center mb-4">
+                    <button class="quantity-btn minus px-2 sm:px-3 py-1 bg-gray-200 rounded-l-lg hover:bg-gray-300 text-sm sm:text-base" aria-label="Decrease quantity">-</button>
+                    <input type="number" class="quantity-input w-10 sm:w-12 text-center border-t border-b border-gray-200 text-sm sm:text-base" value="1" min="1" aria-label="Quantity">
+                    <button class="quantity-btn plus px-2 sm:px-3 py-1 bg-gray-200 rounded-r-lg hover:bg-gray-300 text-sm sm:text-base" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="modal-product-actions">
+                    <button class="add-to-cart btn bg-green-600 text-white px-4 sm:px-6 py-2 rounded-lg hover:bg-green-700 w-full text-sm sm:text-base" aria-label="Add to cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50" id="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="modal-content bg-white rounded-lg p-4 sm:p-6 max-w-xl sm:max-w-2xl w-11/12 sm:w-full relative">
+            <button class="close-cart absolute top-2 right-2 text-gray-600 hover:text-red-600 cursor-pointer text-xl sm:text-2xl" aria-label="Close cart">&times;</button>
+            <h2 id="cart-title" class="text-lg sm:text-2xl font-bold mb-4">Your Shopping Cart</h2>
+            <div id="cart-items" class="max-h-80 sm:max-h-96 overflow-y-auto mb-4">
+                <!-- Cart items will be loaded dynamically -->
+            </div>
+            <div class="cart-total flex justify-between items-center mb-4">
+                <span class="text-base sm:text-lg font-semibold">Total:</span>
+                <span id="cart-total-price" class="text-base sm:text-lg font-bold text-green-600">KSh 0</span>
+            </div>
+            <div class="cart-actions flex flex-col sm:flex-row justify-between gap-3 sm:gap-4">
+                <button id="clear-cart" class="btn bg-red-600 text-white px-4 sm:px-6 py-2 rounded-lg hover:bg-red-700 text-sm sm:text-base" aria-label="Clear cart">Clear Cart</button>
+                <button id="checkout-cart" class="btn bg-green-600 text-white px-4 sm:px-6 py-2 rounded-lg hover:bg-green-700 text-sm sm:text-base" aria-label="Proceed to checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            document.querySelector('.mobile-nav').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

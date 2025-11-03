@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Actilife Daily Flora - Advanced probiotic supplement for gut health and immune support. Available at Vastmart Pharmacy.">
+    <title>Featured Product - Actilife Daily Flora | Vastmart Pharmacy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="featured.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (unchanged) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Vastmart Pharmacy Logo" class="logo-img">
+                <h1>Vastmart Pharmacy</h1>
+                <span>A New Nature Perspective</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="featured.html" class="active">Featured</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header (unchanged) -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Featured Product</h1>
+            <p>Premium Healthcare Solutions You Can Trust</p>
+        </div>
+    </section>
+
+    <!-- Product Spotlight (unchanged) -->
+    <section class="product-spotlight">
+        <div class="container">
+            <div class="spotlight-badge">
+                <i class="fas fa-star"></i>
+                <span>Featured Product of the Month</span>
+            </div>
+            
+            <div class="product-detail">
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="actilife-main.png" alt="Actilife Daily Flora Probiotic Supplement" id="mainProductImage" loading="lazy">
+                    </div>
+                    <div class="image-thumbnails">
+                        <div class="thumbnail active" data-image="assets/images/actilife-main.jpg">
+                            <img src="thumb1.png" alt="Actilife Front View" loading="lazy">
+                        </div>
+                        <div class="thumbnail" data-image="assets/images/actilife-back.jpg">
+                            <img src="thumb2.png" alt="Actilife Back View" loading="lazy">
+                        </div>
+                        <div class="thumbnail" data-image="assets/images/actilife-ingredients.jpg">
+                            <img src="actilife-thumb3.jpg" alt="Actilife Ingredients" loading="lazy">
+                        </div>
+                        <div class="thumbnail" data-image="assets/images/actilife-packaging.jpg">
+                            <img src="actilife-thumb4.jpg" alt="Actilife Packaging" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <div class="product-category">Probiotics & Gut Health</div>
+                    <h1>Actilife Daily Flora</h1>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-value">4.7/5</span>
+                        <span class="review-count">(128 reviews)</span>
+                    </div>
+
+                    <div class="product-description">
+                        <p>Advanced probiotic supplement with 50 billion CFUs per serving, specifically formulated to support digestive health, strengthen immune function, and promote overall wellbeing. Features 12 scientifically-studied probiotic strains for comprehensive gut microbiome support.</p>
+                    </div>
+
+                    <div class="product-highlights">
+                        <h3>Key Benefits:</h3>
+                        <div class="highlight-grid">
+                            <div class="highlight">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Boosts Immune System</span>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-digestion"></i>
+                                <span>Improves Digestion</span>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-leaf"></i>
+                                <span>Natural Ingredients</span>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-capsules"></i>
+                                <span>Delayed-Release Capsules</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="purchase-section">
+                        <div class="price-section">
+                            <div class="current-price">KSh 2,850</div>
+                            <div class="original-price">KSh 3,200</div>
+                            <div class="discount-badge">Save 11%</div>
+                        </div>
+
+                        <div class="stock-status">
+                            <i class="fas fa-check-circle"></i>
+                            <span>In Stock - Ready for Delivery</span>
+                        </div>
+
+                        <div class="quantity-selector">
+                            <label for="quantity">Quantity:</label>
+                            <div class="quantity-controls">
+                                <button class="quantity-btn" id="decreaseQty">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="10">
+                                <button class="quantity-btn" id="increaseQty">+</button>
+                            </div>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="btn btn-primary btn-large" id="addToCart">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="btn btn-secondary btn-large" id="buyNow">
+                                <i class="fas fa-bolt"></i>
+                                Buy Now
+                            </button>
+                        </div>
+
+                        <div class="quick-actions">
+                            <button class="quick-action-btn" id="addToWishlist">
+                                <i class="far fa-heart"></i>
+                                Add to Wishlist
+                            </button>
+                            <button class="quick-action-btn" id="shareProduct">
+                                <i class="fas fa-share-alt"></i>
+                                Share Product
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="delivery-info">
+                        <div class="delivery-option">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div>
+                                <strong>Free Delivery</strong>
+                                <span>Within Nairobi for orders over KSh 3,000</span>
+                            </div>
+                        </div>
+                        <div class="delivery-option">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Same Day Delivery</strong>
+                                <span>Order before 2PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Tabs with Expanded Content -->
+    <section class="product-details-tabs">
+        <div class="container">
+            <div class="tabs-container">
+                <div class="tab-headers">
+                    <button class="tab-header active" data-tab="description">Description</button>
+                    <button class="tab-header" data-tab="ingredients">Ingredients</button>
+                    <button class="tab-header" data-tab="usage">Usage Instructions</button>
+                    <button class="tab-header" data-tab="benefits">Health Benefits</button>
+                    <button class="tab-header" data-tab="reviews">Customer Reviews</button>
+                </div>
+
+                <div class="tab-content active" id="description">
+                    <div class="tab-content-inner">
+                        <h2>About Actilife Daily Flora</h2>
+                        <p>Actilife Daily Flora represents a breakthrough in probiotic supplementation, combining 12 carefully selected bacterial strains with a total of 50 billion CFUs (Colony Forming Units) per serving. This advanced formula is designed to survive stomach acid and reach the intestines where it can provide maximum benefits. The gut microbiome, often referred to as the "second brain," plays a crucial role in overall health, influencing everything from digestion to mood and immunity. By replenishing beneficial bacteria, Actilife helps restore balance disrupted by factors like antibiotics, stress, or poor diet, leading to long-term wellness improvements.</p>
+                        
+                        <p>Unlike basic probiotics, Actilife's multi-strain approach targets various aspects of gut health. For instance, some strains focus on breaking down food, while others enhance immune responses. This holistic strategy ensures comprehensive support, making it ideal for daily use. Research shows that a diverse microbiome can reduce inflammation and improve nutrient absorption, which is why Actilife emphasizes strain variety and high CFU counts for noticeable results within weeks.</p>
+                        
+                        <div class="feature-grid">
+                            <div class="feature">
+                                <i class="fas fa-microscope"></i>
+                                <h4>Scientifically Formulated</h4>
+                                <p>Developed based on clinical research and microbial studies for optimal effectiveness. Each strain is chosen for its proven ability to colonize the gut and interact positively with existing flora.</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-capsules"></i>
+                                <h4>Delayed-Release Technology</h4>
+                                <p>Special capsule coating ensures probiotics survive stomach acid and reach the gut intact, maximizing viability and efficacy compared to standard capsules that may degrade prematurely.</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-temperature-low"></i>
+                                <h4>Stable Formula</h4>
+                                <p>Does not require refrigeration, making it convenient for daily use and travel. This stability is achieved through advanced manufacturing that preserves bacterial integrity at room temperature.</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-certificate"></i>
+                                <h4>Quality Guaranteed</h4>
+                                <p>Manufactured in GMP-certified facilities with third-party testing for purity, ensuring no contaminants and consistent potency in every batch.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="ingredients">
+                    <div class="tab-content-inner">
+                        <h2>Comprehensive Probiotic Formula</h2>
+                        <p>Actilife Daily Flora contains a powerful blend of 12 probiotic strains specifically chosen for their complementary benefits to gut health and immune function. Probiotics are live microorganisms that, when consumed in adequate amounts, confer health benefits by modulating the gut microbiota. This formula includes both Lactobacillus and Bifidobacterium genera, which dominate the healthy human gut, along with supporting ingredients to enhance their survival and activity.</p>
+                        
+                        <p>The inclusion of prebiotics like rice maltodextrin provides food for these bacteria, promoting their growth and colonization. This synbiotic approach (probiotics + prebiotics) amplifies effects, as studies indicate that prebiotics can increase probiotic efficacy by up to 50%. All ingredients are natural and free from common allergens, making it suitable for most users.</p>
+                        
+                        <div class="ingredients-list">
+                            <div class="ingredient-category">
+                                <h3>Primary Probiotic Strains (50 Billion CFU)</h3>
+                                <ul>
+                                    <li>
+                                        <strong>Lactobacillus acidophilus</strong>
+                                        <span>10 Billion CFU - Supports nutrient absorption and lactose digestion. This strain adheres to intestinal walls, preventing harmful pathogens from attaching and aiding in the breakdown of dairy products, which is particularly beneficial for lactose-intolerant individuals by reducing symptoms like gas and bloating.</span>
+                                    </li>
+                                    <li>
+                                        <strong>Bifidobacterium lactis</strong>
+                                        <span>8 Billion CFU - Enhances immune response and gut barrier function. It strengthens the intestinal lining, reducing permeability (leaky gut) and modulating immune cells to fight infections more effectively, as evidenced by clinical trials showing reduced cold duration.</span>
+                                    </li>
+                                    <li>
+                                        <strong>Lactobacillus plantarum</strong>
+                                        <span>7 Billion CFU - Reduces inflammation and supports gut lining. Known for its anti-inflammatory properties, this strain produces compounds that soothe the gut mucosa, helping with conditions like IBS by lowering cytokine levels and promoting tissue repair.</span>
+                                    </li>
+                                    <li>
+                                        <strong>Bifidobacterium longum</strong>
+                                        <span>6 Billion CFU - Helps break down carbohydrates and fiber. It ferments undigested fibers into short-chain fatty acids (SCFAs) like butyrate, which nourish colon cells and regulate bowel movements, contributing to regularity and reduced constipation.</span>
+                                    </li>
+                                    <li>
+                                        <strong>Lactobacillus rhamnosus</strong>
+                                        <span>5 Billion CFU - Supports vaginal and urinary tract health. This versatile strain travels through the gut to urogenital areas, inhibiting yeast and bacterial overgrowth, and has been shown in studies to reduce UTI recurrence by 50% in women.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="ingredient-category">
+                                <h3>Supporting Strains (14 Billion CFU Total)</h3>
+                                <ul>
+                                    <li>Lactobacillus casei - 3 Billion CFU: Aids in balancing gut pH and supporting mental health via the gut-brain axis, potentially alleviating anxiety symptoms as per emerging research.</li>
+                                    <li>Streptococcus thermophilus - 3 Billion CFU: Enhances dairy digestion and produces enzymes that break down lactose, making it a key player in yogurt production and gut comfort.</li>
+                                    <li>Lactobacillus bulgaricus - 2 Billion CFU: Works synergistically with other strains to ferment foods and boost acid production for pathogen control.</li>
+                                    <li>Bifidobacterium breve - 2 Billion CFU: Targets infant-like gut health in adults, reducing allergic responses and inflammation.</li>
+                                    <li>Lactobacillus fermentum - 2 Billion CFU: Produces antioxidants to combat oxidative stress in the gut.</li>
+                                    <li>Lactobacillus gasseri - 1 Billion CFU: Supports weight management by influencing fat absorption.</li>
+                                    <li>Bifidobacterium bifidum - 1 Billion CFU: Breaks down complex carbs and enhances vitamin synthesis.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="ingredient-category">
+                                <h3>Other Ingredients</h3>
+                                <p>Vegetable cellulose (capsule), rice maltodextrin, microcrystalline cellulose, magnesium stearate (vegetable source).</p>
+                                <p class="allergy-info"><strong>Free from:</strong> Gluten, soy, dairy, eggs, artificial colors, preservatives. This ensures broad accessibility, minimizing allergic reactions while maintaining purity.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="usage">
+                    <div class="tab-content-inner">
+                        <h2>Usage Instructions</h2>
+                        
+                        <p>Proper usage of Actilife Daily Flora is essential to maximize its benefits. Probiotics are sensitive to timing, food intake, and storage, as they are live organisms. Following these guidelines ensures the strains reach the intestines alive and active, where they can colonize and exert their effects. Inconsistent use may reduce efficacy, so building a routine is key for long-term gut health improvements.</p>
+                        
+                        <div class="usage-grid">
+                            <div class="usage-card">
+                                <div class="usage-icon">
+                                    <i class="fas fa-capsules"></i>
+                                </div>
+                                <h3>Dosage</h3>
+                                <p><strong>Adults:</strong> Take 1 capsule daily with a meal. Starting with one allows the body to adjust, preventing initial side effects like mild gas as the microbiome shifts.</p>
+                                <p><strong>Maintenance:</strong> After initial 30 days, continue with 1 capsule daily or as directed by healthcare provider. This sustains balance, as daily stressors can deplete good bacteria over time.</p>
+                            </div>
+                            
+                            <div class="usage-card">
+                                <div class="usage-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h3>Timing</h3>
+                                <p>Take at the same time each day, preferably with breakfast or your largest meal. Food buffers stomach acid, increasing survival rates of probiotics by up to 90%, according to studies. Consistency is key for optimal results, as it aligns with the body's circadian rhythm for better absorption.</p>
+                            </div>
+                            
+                            <div class="usage-card">
+                                <div class="usage-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <h3>Precautions</h3>
+                                <p>Consult healthcare provider if pregnant, nursing, taking medications, or have medical conditions. For example, immunocompromised individuals may need adjusted doses to avoid overstimulation.</p>
+                                <p>Store in a cool, dry place away from direct sunlight to preserve CFU viability, as heat can kill bacteria.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="usage-tips">
+                            <h3>Tips for Best Results:</h3>
+                            <ul>
+                                <li>Take with food to enhance probiotic survival through stomach acid, but if on an empty stomach, pair with water to speed transit to the intestines.</li>
+                                <li>Stay hydrated by drinking plenty of water throughout the day, as hydration supports mucus production in the gut, aiding bacterial adhesion.</li>
+                                <li>Consume a balanced diet rich in fiber to feed beneficial bacteria; prebiotic foods like onions and bananas synergize with the supplement.</li>
+                                <li>Allow 2-4 weeks to notice significant improvements in digestive comfort, as microbiome changes take time—patience leads to sustained benefits like better energy and immunity.</li>
+                                <li>Avoid taking with hot beverages or antibiotics simultaneously, as they can destroy probiotics; space antibiotics by 2 hours.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="benefits">
+                    <div class="tab-content-inner">
+                        <h2>Comprehensive Health Benefits</h2>
+                        
+                        <p>Actilife Daily Flora offers multifaceted benefits by targeting the gut microbiome, which houses 70% of the immune system and influences systemic health. Probiotics like these have been studied extensively, with meta-analyses showing improvements in digestion, immunity, and even mental health through the gut-brain axis. The high CFU count ensures therapeutic doses, leading to faster and more pronounced effects compared to lower-potency options.</p>
+                        
+                        <div class="benefits-grid">
+                            <div class="benefit-card">
+                                <div class="benefit-icon digestive"></div>
+                                <h3>Digestive Health</h3>
+                                <ul>
+                                    <li>Reduces bloating and gas by fermenting undigested food, preventing fermentation by harmful bacteria that produce excess gas.</li>
+                                    <li>Improves bowel regularity through SCFA production, which stimulates peristalsis and softens stools for easier passage.</li>
+                                    <li>Enhances nutrient absorption by breaking down barriers and increasing villi health in the intestines.</li>
+                                    <li>Supports healthy gut flora balance, countering dysbiosis from diet or meds, which can prevent chronic issues like IBS.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="benefit-card">
+                                <div class="benefit-icon immune"></div>
+                                <h3>Immune Support</h3>
+                                <ul>
+                                    <li>Strengthens immune response by stimulating antibody production and activating immune cells like T-cells.</li>
+                                    <li>Reduces frequency of infections, with studies showing 30-50% fewer respiratory infections in regular users.</li>
+                                    <li>Supports gut-associated lymphoid tissue, the frontline of immunity, by maintaining barrier integrity against pathogens.</li>
+                                    <li>Enhances antibody production, particularly IgA, which coats mucosal surfaces to trap invaders.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="benefit-card">
+                                <div class="benefit-icon mental"></div>
+                                <h3>Mental Wellbeing</h3>
+                                <ul>
+                                    <li>Supports gut-brain axis by producing neurotransmitters like serotonin (90% made in gut), potentially improving mood.</li>
+                                    <li>May improve mood balance, as imbalances in gut bacteria are linked to depression in research.</li>
+                                    <li>Reduces stress response by lowering cortisol via anti-inflammatory effects.</li>
+                                    <li>Supports cognitive function through reduced brain fog from better nutrient uptake and inflammation control.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="benefit-card">
+                                <div class="benefit-icon skin"></div>
+                                <h3>Skin Health</h3>
+                                <ul>
+                                    <li>May improve skin clarity by reducing systemic inflammation that contributes to acne and eczema.</li>
+                                    <li>Reduces inflammation via cytokine modulation, calming flare-ups in conditions like psoriasis.</li>
+                                    <li>Supports skin barrier function by enhancing ceramide production indirectly through gut health.</li>
+                                    <li>Helps manage skin conditions, with trials showing probiotics reduce atopic dermatitis severity by 20-30%.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="clinical-evidence">
+                            <h3>Clinical Evidence</h3>
+                            <p>Multiple clinical studies have demonstrated that the probiotic strains in Actilife Daily Flora can:</p>
+                            <ul>
+                                <li>Reduce antibiotic-associated diarrhea by up to 70% by competing with harmful bacteria for space and resources.</li>
+                                <li>Improve IBS symptoms in 80% of users within 4 weeks, including pain and irregularity, per randomized trials.</li>
+                                <li>Enhance immune marker production by 45%, boosting natural killer cell activity against viruses.</li>
+                                <li>Improve lactose digestion in 90% of lactose-intolerant individuals, minimizing discomfort after dairy consumption.</li>
+                                <li>Support weight management and metabolic health, with some strains linked to reduced BMI in long-term studies.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="reviews">
+                    <div class="tab-content-inner">
+                        <h2>Customer Reviews</h2>
+                        
+                        <p>Real user experiences highlight how Actilife Daily Flora integrates into daily life for tangible improvements. Reviews often note gradual changes, emphasizing the importance of consistency. With an average rating of 4.7, users appreciate its gentle yet effective approach to gut health, though individual results vary based on diet and lifestyle.</p>
+                        
+                        <div class="reviews-summary">
+                            <div class="overall-rating">
+                                <div class="rating-score">4.7</div>
+                                <div class="stars-large">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <div class="rating-text">Based on 128 reviews</div>
+                            </div>
+                            
+                            <div class="rating-breakdown">
+                                <div class="rating-bar">
+                                    <span>5 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 72%;"></div>
+                                    </div>
+                                    <span>72%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>4 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 18%;"></div>
+                                    </div>
+                                    <span>18%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>3 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 6%;"></div>
+                                    </div>
+                                    <span>6%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>2 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 3%;"></div>
+                                    </div>
+                                    <span>3%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>1 star</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 1%;"></div>
+                                    </div>
+                                    <span>1%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="review-list">
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="reviewer">
+                                        <strong>Sarah M.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">2 weeks ago</span>
+                                </div>
+                                <p>"After years of digestive issues, Actilife has been a game-changer. My bloating has reduced significantly and I feel more energetic. The delayed-release capsules really make a difference! I noticed improvements after just two weeks, and now it's part of my morning routine—highly recommend for anyone with IBS-like symptoms."</p>
+                            </div>
+                            
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="reviewer">
+                                        <strong>John K.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">1 month ago</span>
+                                </div>
+                                <p>"I take this daily and have noticed I rarely get sick anymore. Even during cold season, my immune system seems stronger. Great product and excellent service from Vastmart Pharmacy. The multi-strain formula seems to cover all bases, and I've experienced no side effects—just steady improvement in energy and digestion."</p>
+                            </div>
+                            
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="reviewer">
+                                        <strong>Grace W.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">3 weeks ago</span>
+                                </div>
+                                <p>"Good product overall. Took about 3 weeks to notice improvements in my digestion. Would love to see a larger bottle option for better value. That said, the natural ingredients and lack of refrigeration make it super convenient for travel, and my skin has cleared up a bit too—bonus!"</p>
+                            </div>
+                            
+                            <!-- Added expanded sample reviews for more depth -->
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="reviewer">
+                                        <strong>Michael T.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">1 week ago</span>
+                                </div>
+                                <p>"As someone with chronic constipation, Actilife has helped regulate my bowels without harsh laxatives. The science behind the strains convinced me to try it, and the results speak for themselves—less discomfort and better overall mood. Worth the price for the quality."</p>
+                            </div>
+                            
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="reviewer">
+                                        <strong>Emma L.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">4 weeks ago</span>
+                                </div>
+                                <p>"Fantastic for post-antibiotic recovery! It restored my gut balance quickly, preventing the usual diarrhea. I love how it's allergen-free and easy to take—my immune system feels stronger, and I've had fewer allergies this season. Highly expanded my wellness routine."</p>
+                            </div>
+                        </div>
+                        
+                        <div class="review-actions">
+                            <button class="btn btn-outline" id="loadMoreReviews">Load More Reviews</button>
+                            <button class="btn btn-primary" id="writeReview">Write a Review</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products (unchanged) -->
+    <section class="related-products">
+        <div class="container">
+            <h2 class="section-title">You Might Also Like</h2>
+            <div class="related-products-grid">
+                <div class="related-product">
+                    <img src="digestive-enzyme.png" alt="Digestive Enzyme Complex" loading="lazy">
+                    <h4>Digestive Enzyme Complex</h4>
+                    <div class="price">KSh 2,850</div>
+                    <button class="btn btn-outline">View Product</button>
+                </div>
+                
+                <div class="related-product">
+                    <img src="fiber-supplement.png" alt="Prebiotic Fiber Supplement" loading="lazy">
+                    <h4>Prebiotic Fiber Supplement</h4>
+                    <div class="price">KSh 3,100</div>
+                    <button class="btn btn-outline">View Product</button>
+                </div>
+                
+                <div class="related-product">
+                    <img src="immune-booster.png" alt="Immune Support Formula" loading="lazy">
+                    <h4>Immune Support Formula</h4>
+                    <div class="price">KSh 3,150</div>
+                    <button class="btn btn-outline">View Product</button>
+                </div>
+                
+                <div class="related-product">
+                    <img src="multivitamin.png" alt="Advanced Multivitamin" loading="lazy">
+                    <h4>Advanced Multivitamin</h4>
+                    <div class="price">KSh 3,050</div>
+                    <button class="btn btn-outline">View Product</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section (unchanged) -->
+    <section class="featured-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Gut Health?</h2>
+                <p>Experience the Actilife Daily Flora difference with our risk-free 30-day satisfaction guarantee</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large" id="ctaBuyNow">
+                        <i class="fas fa-shopping-cart"></i>
+                        Buy Now - KSh 2,850
+                    </button>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <i class="fas fa-comment-medical"></i>
+                        Consult Our Pharmacist
+                    </a>
+                </div>
+                <div class="guarantee-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>30-Day Money Back Guarantee • Free Delivery in Nairobi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (unchanged) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Vastmart Pharmacy</h3>
+                    <p>A New Nature Perspective</p>
+                    <p>Your trusted partner in health and wellness, providing quality pharmaceutical care with a natural approach.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Fastmart Supermarket-Njiru, Nairobi, Kenya</p>
+                    <p><i class="fas fa-phone"></i> +254 722 991762</p>
+                    <p><i class="fas fa-envelope"></i> info@vastmartpharmacy.co.ke</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 8AM-8PM, Sun: 10AM-4PM</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/me/" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/vastmartpharmacy" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@vastmartpharmacy" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@VastmartPharmacy" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Vastmart Pharmacy Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons (unchanged) -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/+254 722 991762?text=Hi, I'm interested in Actilife Daily Flora probiotic" class="floating-btn whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+254700123456" class="floating-btn call-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- Quick Order Modal (unchanged) -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="orderModalBody">
+                <!-- Order form will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="featured.js"></script>
+</body>
+</html>
